@@ -1,1 +1,0 @@
-All images in this directory are used in a fantasy game I have been developing in Godot. 
